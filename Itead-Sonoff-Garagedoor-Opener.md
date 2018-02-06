@@ -82,9 +82,7 @@ All supported HomeKit devices can be found in [this file](https://github.com/Kha
 ### Node-Red Program Logic
 ![screenshot_2](https://user-images.githubusercontent.com/30130742/35887663-56f0128a-0b95-11e8-8a87-fab261d13e1d.png)
 
-To program the logic behind the whole system we use Node-Red. Make sure that Node-Red also starts automatically after a reboot of your server, otherwise the garage opener will not work. If you have named your Sonoff or Wemos D1 mini module differently than I have to adjust the names in the purple nodes, otherwise no MQTT commands can be received. You probably also need to change the address to your MQTT broker in the purple Nodes.
-
-With the blue nodes you add the device in Homebridge and you have a physical button in the Apple Home app. 
+To program the logic behind the whole system we use Node-Red. Make sure that Node-Red also starts automatically after a reboot of your server, otherwise the garage opener will not work. If you have named your Sonoff or Wemos D1 mini module differently than I have to adjust the names in the purple nodes, otherwise no MQTT commands can be received. You probably also need to change the address to your MQTT broker in the purple Nodes. With the blue nodes you add the device in Homebridge and you have a physical button in the Apple Home app. 
 
 Copy this code and paste this in Node-Red:
 ```
