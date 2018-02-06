@@ -71,6 +71,13 @@ Watch out for the controller Subscribe and Publish!<br/>
 3. Under Tools -> Advanced set NTP Settings
 4. Set Fix IP Adress under Config for better Connection and Handling
 
+### Install homebridge-mqtt
+Follow the instructions on [this](https://github.com/cflurin/homebridge-mqtt) page to install the Homebridge plugin homebridge-mqtt. The plugin was programmed by @cflurin. Many thanks for this great plugin that offers so many possibilities!
+
+All supported HomeKit devices can be found in [this file](https://github.com/KhaosT/HAP-NodeJS/blob/master/lib/gen/HomeKitTypes.js). A service is, so to speak, the device itself, which is displayed in HomeKit and these services then have characteristics for them to work. That's just a small description of the system. If you want to know more about it you should inform yourself on the internet.
+
+* I have also created a Node Red Flow that lists all available services to test simple functions. You can find that here!
+
 # Wiring
 
 # Remarks
