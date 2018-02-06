@@ -65,6 +65,7 @@ To Do: Add command
 Watch out for the controller Subscribe and Publish!<br/>
 ![screenshot_1](https://user-images.githubusercontent.com/30130742/35862770-12ca17c4-0b4d-11e8-8463-2548250f04a2.png)
 2. Add new Devices Switch input for both Reed Sensors:<br/>
+A sensor detects whether the garage door is open and the other whether the garage door is closed. Of course, the sensor has to be attached to the garage the right way.
 ![unbenannt-5](https://user-images.githubusercontent.com/30130742/35863294-8e28b8c0-0b4e-11e8-82f2-ae48238d6b77.png)<br/>
 ![unbenannt-3](https://user-images.githubusercontent.com/30130742/35863174-217e15ee-0b4e-11e8-8f04-6d5987747120.png)
 ![unbenannt-4](https://user-images.githubusercontent.com/30130742/35863177-231b66c2-0b4e-11e8-87fe-fcb2c222b500.png)
@@ -82,10 +83,20 @@ All supported HomeKit devices can be found in [this file](https://github.com/Kha
 To Do: Add Code
 
 # Wiring
-| First Header  | Second Header |
+Connect the Sonoff Module to the power via USB. The ESP8266 module, in turn, gets its power from the 3.3v pin on the Sonoff module. No idea if this is good or bad to power over the 3.3v pin of the sonoff module but it works and saves a USB cable.
+
+| ESP8266  | Sonoff 1 Channel |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| 3.3v  | 3.3v  |
+| GND  | GND  |
+
+| ESP8266  | Reed Sensor 1 | Reed Sensor 2 |
+| ------------- | ------------- | ------------- |
+| GND  | Cable1  | Cable1  |
+| D6  | Cable2  |   |
+| D7  |   | Cable2  |
+
+With my Reed contacts, it makes no difference which of the two cables is connected to GND and the respective GPIO pin. One cable must be connected to GND the other to a GPIO
 
 # Remarks
 Nothing
