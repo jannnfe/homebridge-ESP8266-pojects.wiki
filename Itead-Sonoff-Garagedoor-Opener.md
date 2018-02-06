@@ -78,8 +78,17 @@ All supported HomeKit devices can be found in [this file](https://github.com/Kha
 
 * I have also created a Node Red Flow that lists all available services to test simple functions. You can find that list here and you can add this flow to your own Node-Red!
 
+### Node-Red Program Logic
+To Do: Add Code
+
 # Wiring
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 # Remarks
+Nothing
 
 # Credentials
+To Do: Add Credentials
