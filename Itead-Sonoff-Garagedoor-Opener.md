@@ -99,7 +99,7 @@ Connect the Sonoff Module to the power via USB. The ESP8266 module, in turn, get
 With my Reed contacts, it makes no difference which of the two cables is connected to GND and the respective GPIO pin. One cable must be connected to GND the other to a GPIO
 
 # Remarks
-Nothing
+If you have questions about this project, you can ask them [here](https://github.com/jannnfe/homebridge-ESP8266-pojects/issues)!
 
 # Credentials
 To Do: Add Credentials
