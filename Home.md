@@ -3,8 +3,8 @@ On the right you can see the overview of all projects. Choose a project to find 
 
 | Project | State | Documentation | Difficulty |
 | ------------- | ------------- | ------------- | ------------- |
-| Itead Sonoff Garagedoor Opener | Finish | In Progress | Middle |
-| Itead Sonoff Door Opener | Finish | Finsih | Easy |
+| Itead Sonoff Garagedoor Opener | Finish | Finsih | Middle |
+| Itead Sonoff Door Opener | Finish | In Progress | Easy |
 | Itead Sonoff Thermostat | Beta | In Progress | Hard |
 | ESP8266 Mailbox Sensor | Development | In Progress | Middle |
 | Zoneminder Camera Motion Sensor | Finish | In Progress | Middle |
