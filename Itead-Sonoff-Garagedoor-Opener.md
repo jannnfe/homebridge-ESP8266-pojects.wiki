@@ -10,6 +10,7 @@ Be sure to check out the [main page](https://github.com/jannnfe/homebridge-ESP82
 * ESP8266 Wemos D1 Mini
 * 2x Reed Switchs
 * Wires
+* Jumper Cable
 
 ### Software
 * Sonoff-Tasmota Firmware
@@ -18,11 +19,28 @@ Be sure to check out the [main page](https://github.com/jannnfe/homebridge-ESP82
 
 # Explanations
 ### Flashing Tasmota Firmware
-We have to flash our Sonoff module with a new firmware called Sonoff-Tasmota. With this we are able to send and receive MQTT commands. Likewise, we no longer need the annoying Itead's China servers and the whole system runs locally on our network. To flash the Sonoff-Tasmota firmware there are many instructions but few for the 1 Channel module of Itead. That's why I want to go into the process with this module in more detail. There are some types of this Module with diffrent access to TX and RX, the pins we need for flashing:
-
+We have to flash our Sonoff module with a new firmware called Sonoff-Tasmota. With this we are able to send and receive MQTT commands. Likewise, we no longer need the annoying Itead's China servers and the whole system runs locally on our network. To flash the Sonoff-Tasmota firmware there are many instructions but few for the 1 Channel module of Itead. That's why I want to go into the process with this module in more detail. There are some types of this Module with diffrent access to TX and RX, the pins we need for flashing:<br/>
 ![unbenannt-1](https://user-images.githubusercontent.com/30130742/35859337-f029041c-0b3f-11e8-8f79-f883ee986993.png)
-![unbenannt-2](https://user-images.githubusercontent.com/30130742/35859474-7a84bfb6-0b40-11e8-89a8-cef15bb19512.png)
+![unbenannt-2](https://user-images.githubusercontent.com/30130742/35859474-7a84bfb6-0b40-11e8-89a8-cef15bb19512.png)<br/>
+PSF-B01 Chip:<br/>
 ![unbenannt-3](https://user-images.githubusercontent.com/30866642/29122265-fc2e6cbe-7d11-11e7-89d5-3e6db378b2fc.jpg)
+
+1. Set Up Arduino IDE like [here](https://github.com/arendst/Sonoff-Tasmota/wiki/Arduino-IDE)
+2. Load latest Sonoff-Tasmota (Source Code) Firmware [here](https://github.com/arendst/Sonoff-Tasmota/releases)
+3. Open Source Code in Arduino IDE and edit user_config.h.<br/>
+Change PULSETIME to a value above 10 :
+```
+#define APP_PULSETIME       10      // [PulseTime] Time in 0.1 Sec to turn off power for relay 1 (0 = disabled)
+```
+4. Add also in the user_config.h your WiFi and MQTT Connections
+5. Connect the Jumper Cables from your FTDI to the module shown in the pictures above<br/>
+Note: If you have a module with which you need to connect RX and TX directly to the chip, it is enough if you just hold the two cables to the contacts "pins" seen in this [video](https://www.youtube.com/watch?v=vzoM4op60jo)
+6. Get into flashing Mode: Connect 3.3V while pressing both buttons and than press the bottom one like in this [video](https://www.youtube.com/watch?v=E0WBoFCcnYY)
+7. Use Board: Generic ESP8285 Module & Flash Size: 1M (512k SPIFFS) for this Module
+8. Upload Sonoff-Tasmota Firmware
+9. Find out IP Adress of your Module and connect to it by typing for example 192.168.178.23 in your browser
+10. Change Module Type (Configuration -> Configure Module) to "12 1 Channel"
+
 
 # Wiring
 
