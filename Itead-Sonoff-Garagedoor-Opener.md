@@ -1,5 +1,5 @@
 # Introduction
-With this guide, you can turn your current garage door into a smart garage door. The project is a bit more complex but the end result is worth it. So, for example, you can say to Siri "Hey Siri, open the garage door" and the garage door will open.
+With this guide, you can turn your current garage door into a smart garage door. The project is a bit more complex but the end result is worth it. So, for example, you can say to Siri "Hey Siri, open the garage door" and the garage door will open. Please note that this project is a garage door that is switched with a closing contact. Means when the contact is closed, the garage will open. When the contact closes again, the garage door stops and when the contact closes again, the garage door will close.
 
 # Pictures & Sample
 
@@ -10,7 +10,7 @@ Be sure to check out the [main page](https://github.com/jannnfe/homebridge-ESP82
 * ESP8266 Wemos D1 Mini
 * 2x Reed Switchs
 * Wires
-* Jumper Cable
+* Jumper Cables
 
 ### Software
 * Sonoff-Tasmota Firmware
@@ -19,7 +19,8 @@ Be sure to check out the [main page](https://github.com/jannnfe/homebridge-ESP82
 
 # Explanations
 ### Flashing Tasmota Firmware
-We have to flash our Sonoff module with a new firmware called Sonoff-Tasmota. With this we are able to send and receive MQTT commands. Likewise, we no longer need the annoying Itead's China servers and the whole system runs locally on our network. To flash the Sonoff-Tasmota firmware there are many instructions but few for the 1 Channel module of Itead. That's why I want to go into the process with this module in more detail. There are some types of this Module with diffrent access to TX and RX, the pins we need for flashing:<br/>
+We have to flash our Sonoff module with a new firmware called Sonoff-Tasmota. With this we are able to send and receive MQTT commands. Likewise, we no longer need the annoying Itead's China servers and the whole system runs locally on our network. To flash the Sonoff-Tasmota firmware there are many instructions but few for the 1 Channel module of Itead. That's why I want to go into the process with this module in more detail. There are some types of this Module with diffrent access to TX and RX, the pins we need for flashing:
+
 ![unbenannt-1](https://user-images.githubusercontent.com/30130742/35859337-f029041c-0b3f-11e8-8f79-f883ee986993.png)
 ![unbenannt-2](https://user-images.githubusercontent.com/30130742/35859474-7a84bfb6-0b40-11e8-89a8-cef15bb19512.png)<br/>
 PSF-B01 Chip:<br/>
@@ -41,6 +42,9 @@ Note: If you have a module with which you need to connect RX and TX directly to 
 9. Find out IP Adress of your Module and connect to it by typing for example 192.168.178.23 in your browser
 10. Change Module Type (Configuration -> Configure Module) to "12 1 Channel"
 
+Now the Sonoff should turn on for a few seconds and then turn off alone when you switch it over the web interface. Check your Console in the web interface if MQTT commands are sent.
+
+### Flashing ESPEasy Firmware
 
 # Wiring
 
