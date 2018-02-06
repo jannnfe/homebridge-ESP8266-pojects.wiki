@@ -57,11 +57,17 @@ Note: Mac/Linux user can use this command in Terminal to flash:<br/>
 To Do: Add command
 ```
 3. Flash ESP8266 Wemos D1 mini
-4. Connect to Wifi ESP_0 and add your WiFi Connections
-5. Connect to your main WiFi and type in the IP Adress of your ESP8266 Module
+4. Connect to WiFi "ESP_0" and add your WiFi Connections
+5. Connect to your main WiFi and type in the IP Adress of your ESP8266 Module in your Browser
 
 ### ESPEasy Configuration
-
+1. Add new Controller OpenHAB MQTT and add your MQTT Connections:<br/>
+Watch out for the controller Subscribe and Publish!<br/>
+![screenshot_1](https://user-images.githubusercontent.com/30130742/35862770-12ca17c4-0b4d-11e8-8463-2548250f04a2.png)
+2. Add new Devices Switch input for both Reed Sensors:<br/>
+![unbenannt-5](https://user-images.githubusercontent.com/30130742/35863294-8e28b8c0-0b4e-11e8-82f2-ae48238d6b77.png)<br/>
+![unbenannt-3](https://user-images.githubusercontent.com/30130742/35863174-217e15ee-0b4e-11e8-8f04-6d5987747120.png)
+![unbenannt-4](https://user-images.githubusercontent.com/30130742/35863177-231b66c2-0b4e-11e8-87fe-fcb2c222b500.png)
 
 # Wiring
 
