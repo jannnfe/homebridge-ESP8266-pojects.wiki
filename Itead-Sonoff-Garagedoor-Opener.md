@@ -76,7 +76,7 @@ Follow the instructions on [this](https://github.com/cflurin/homebridge-mqtt) pa
 
 All supported HomeKit devices can be found in [this file](https://github.com/KhaosT/HAP-NodeJS/blob/master/lib/gen/HomeKitTypes.js). A service is, so to speak, the device itself, which is displayed in HomeKit and these services then have characteristics for them to work. That's just a small description of the system. If you want to know more about it you should inform yourself on the internet.
 
-* I have also created a Node Red Flow that lists all available services to test simple functions. You can find that here!
+* I have also created a Node Red Flow that lists all available services to test simple functions. You can find that list here and you can add this flow to your own Node-Red!
 
 # Wiring
 
