@@ -90,11 +90,11 @@ Connect the Sonoff Module to the power via USB. The ESP8266 module, in turn, get
 | 3.3v  | 3.3v  |
 | GND  | GND  |
 
-| ESP8266  | Reed Sensor 1 | Reed Sensor 2 |
+| ESP8266 | Reed Sensor 1 | Reed Sensor 2 |
 | ------------- | ------------- | ------------- |
-| GND  | Cable1  | Cable1  |
-| D6  | Cable2  |   |
-| D7  |   | Cable2  |
+| GND | Cable1 | Cable1 |
+| D6 |  | Cable2 |
+| D7 | Cable2 |  |
 
 With my Reed contacts, it makes no difference which of the two cables is connected to GND and the respective GPIO pin. One cable must be connected to GND the other to a GPIO
 
