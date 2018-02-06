@@ -43,9 +43,9 @@ Note: If you have a module with which you need to connect RX and TX directly to 
 9. Find out IP Adress of your Module and connect to it by typing for example 192.168.178.23 in your browser
 10. Change Module Type (Configuration -> Configure Module) to "12 1 Channel"
 
-Now the Sonoff should turn on for a few seconds and then turn off alone when you switch it over the web interface. Check your Console in the web interface if MQTT commands are sent.
+Now the Sonoff should turn on for a few seconds and then turn off alone when you switch it over the web interface. Check your Console in the web interface if MQTT commands are sent. Do you have trouble to flash this Sonoff Module mybe [this](https://github.com/arendst/Sonoff-Tasmota/issues/893) will help you.
 
-### Flashing ESPEasy Firmware & Configuration
+### Flashing ESPEasy Firmware
 To know if our garage door is up or down, we need sensors that give us the status. These Reed sensors are connected to an ESP8266 module, in this case the Wemos D1 mini. In order for us to configure a nice web interface on this module we are flashing the Wemos D1 mini with the ESPEasy firmware. The Wemos D1 is very easy to flash. All you need is a micro USB cable.
 
 ![wemosd1mini](https://user-images.githubusercontent.com/30130742/35861950-4189797c-0b4a-11e8-8dc3-351390b97186.jpg)
@@ -59,6 +59,9 @@ To Do: Add command
 3. Flash ESP8266 Wemos D1 mini
 4. Connect to Wifi ESP_0 and add your WiFi Connections
 5. Connect to your main WiFi and type in the IP Adress of your ESP8266 Module
+
+### ESPEasy Configuration
+
 
 # Wiring
 
