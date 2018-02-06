@@ -14,9 +14,9 @@ Be sure to check out the [main page](https://github.com/jannnfe/homebridge-ESP82
 * Jumper Cables
 
 ### Software
-* Sonoff-Tasmota Firmware
-* ESPEasy Firmware
-* homebridge-mqtt
+* [Sonoff-Tasmota Firmware](https://github.com/arendst/Sonoff-Tasmota)
+* [ESPEasy Firmware](https://www.letscontrolit.com/wiki/index.php/ESPEasy)
+* [homebridge-mqtt](https://github.com/cflurin/homebridge-mqtt)
 
 # Explanations
 ### Flashing Tasmota Firmware
@@ -52,7 +52,10 @@ To know if our garage door is up or down, we need sensors that give us the statu
 
 1. Download latest ESPEasy-mega Firmware [here](https://github.com/letscontrolit/ESPEasy/releases)
 2. Open FlashESP8266 and choose your COM Port and Firmware (ESP_Easy_mega-XXX_dev_ESP8266_4096.bin)<br/>
-Note: Mac/Linux user can use this command: To Do: Add command
+Note: Mac/Linux user can use this command in Terminal to flash:<br/>
+```
+To Do: Add command
+```
 3. Flash ESP8266 Wemos D1 mini
 4. Connect to Wifi ESP_0 and add your WiFi Connections
 5. Connect to your main WiFi and type in the IP Adress of your ESP8266 Module
