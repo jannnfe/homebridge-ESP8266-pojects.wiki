@@ -68,6 +68,8 @@ Watch out for the controller Subscribe and Publish!<br/>
 ![unbenannt-5](https://user-images.githubusercontent.com/30130742/35863294-8e28b8c0-0b4e-11e8-82f2-ae48238d6b77.png)<br/>
 ![unbenannt-3](https://user-images.githubusercontent.com/30130742/35863174-217e15ee-0b4e-11e8-8f04-6d5987747120.png)
 ![unbenannt-4](https://user-images.githubusercontent.com/30130742/35863177-231b66c2-0b4e-11e8-87fe-fcb2c222b500.png)
+3. Under Tools -> Advanced set NTP Settings
+4. Set Fix IP Adress under Config for better Connection and Handling
 
 # Wiring
 
