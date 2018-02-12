@@ -2,7 +2,7 @@
 With this guide, you can turn your current garage door into a smart garage door. The project is a bit more complex but the end result is worth it. So, for example, you can say to Siri "Hey Siri, open the garage door" and the garage door will open. Please note that this project is a garage door that is switched with a closing contact. Means when the contact is closed, the garage will open. When the contact closes again, the garage door stops and when the contact closes again, the garage door will close.
 
 # Pictures & Sample
-To Do: Add example Gif
+![ezgif com-video-to-gif](https://user-images.githubusercontent.com/30130742/36121445-7a746886-1046-11e8-8e2c-2ba4577bd825.gif)
 
 # Requirements
 Be sure to check out the [main page](https://github.com/jannnfe/homebridge-ESP8266-pojects) for the basic requirements!
