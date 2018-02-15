@@ -38,7 +38,7 @@ Change PULSETIME to a value above 10 :
 5. Connect the Jumper Cables from your FTDI to the module shown in the pictures above<br/>
 Note: If you have a module with which you need to connect RX and TX directly to the chip, it is enough if you just hold the two cables to the contacts "pins" seen in this [video](https://www.youtube.com/watch?v=vzoM4op60jo)
 6. Get into flashing Mode: Connect 3.3V while pressing both buttons and than press the bottom one like in this [video](https://www.youtube.com/watch?v=E0WBoFCcnYY)
-7. Use Board: Generic ESP8285 Module & Flash Size: 1M (512k SPIFFS) for this Module
+7. Use Board: Generic ESP8266 Module & Flash Size: 1M (no SPIFFS) for this Module
 8. Upload Sonoff-Tasmota Firmware
 9. Find out IP Adress of your Module and connect to it by typing for example 192.168.178.23 in your browser
 10. Change Module Type (Configuration -> Configure Module) to "12 1 Channel"
