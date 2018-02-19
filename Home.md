@@ -5,7 +5,7 @@ On the right you can see the overview of all projects. Choose a project to find 
 | ------------- | ------------- | ------------- | ------------- |
 | Itead Sonoff Garagedoor Opener | Done | [Here](https://github.com/jannnfe/homebridge-ESP8266-pojects/wiki/Itead-Sonoff-Garagedoor-Opener) | Middle |
 | Itead Sonoff Door Opener | Done | In Progress | Easy |
-| Itead Sonoff Thermostat | Done | NEXT | Hard |
+| Itead Sonoff Thermostat | Done | [Here](https://github.com/jannnfe/homebridge-ESP8266-pojects/wiki/Itead-Sonoff-Thermostat) | Hard |
 | ESP8266 Mailbox Sensor | Development | In Progress | Middle |
 | Zoneminder Camera Motion Sensor | Done | In Progress | Middle |
 | ESP8266 Temperature & Humidity | Done | In Progress | Easy |
