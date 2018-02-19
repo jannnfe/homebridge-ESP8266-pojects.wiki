@@ -4,8 +4,8 @@ This page is about one of my best projects. However, this is also one of the mos
 I hid the whole system in a large flush-mounted box and "clad" it with Gira System elements. From Gira there is also a blind cover, which I have slipped on with a Dremel and have glued the display behind it. If you do not have a Gira system installed at home, you may need to take care of how best to build it in your home.
 
 # Pictures & Sample
-![Bild2](https://user-images.githubusercontent.com/30130742/36396975-e1f0cd68-15c0-11e8-9427-e5cd17138b85.png)
-![Bild](https://user-images.githubusercontent.com/30130742/36396807-358ad94c-15c0-11e8-957d-95acd6657e20.gif)
+![Bild1](https://user-images.githubusercontent.com/30130742/36397079-5b11763e-15c1-11e8-8a8b-98c1fd8d307a.png)
+![Bild2](https://user-images.githubusercontent.com/30130742/36397082-5e55449c-15c1-11e8-9334-bea521b8b897.gif)
 
 
 # Requirements
