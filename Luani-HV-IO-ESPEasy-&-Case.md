@@ -99,7 +99,7 @@ The suitable housing for the module is also available for download from the proj
 ![top](https://user-images.githubusercontent.com/30130742/52072879-5b5a4a00-2586-11e9-826a-c4d4975ffed0.png)
 ![front](https://user-images.githubusercontent.com/30130742/52072880-5b5a4a00-2586-11e9-86c0-2d3bab7bec20.png)
 
-Download: [https://raw.githubusercontent.com/jannnfe/homebridge-ESP8266-pojects/master/files/Luani%20HV%20IO%20Case/LuaniESP8266-Deckel-IO.stl](LuaniESP8266-Deckel-IO)
+Download: [https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/jannnfe/homebridge-ESP8266-pojects/blob/master/files/Luani%20HV%20IO%20Case/LuaniESP8266-Deckel-IO.stl](LuaniESP8266-Deckel-IO)
 
 # Remarks
 If you have questions about this project, you can ask them [here](https://github.com/jannnfe/homebridge-ESP8266-pojects/issues)!
