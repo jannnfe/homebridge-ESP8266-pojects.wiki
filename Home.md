@@ -3,7 +3,7 @@ On the right you can see the overview of all projects. Choose a project to find 
 
 | Project | State | Documentation | Difficulty |
 | ------------- | ------------- | ------------- | ------------- |
-| Luani HV IO ESPEasy & Case | Done | [Here](https://github.com/jannnfe/homebridge-ESP8266-pojects/wiki/Luani-HV-IO-ESPEasy-&-Casing) | Hard |
+| Luani HV IO ESPEasy & Case | Done | [Here](https://github.com/jannnfe/homebridge-ESP8266-pojects/wiki/Luani-HV-IO-ESPEasy-&-Case) | Hard |
 | Itead Sonoff Garagedoor Opener | Done | [Here](https://github.com/jannnfe/homebridge-ESP8266-pojects/wiki/Itead-Sonoff-Garagedoor-Opener) | Middle |
 | Itead Sonoff Door Opener | Done | In Progress | Easy |
 | Itead Sonoff Thermostat | Done | [Here](https://github.com/jannnfe/homebridge-ESP8266-pojects/wiki/Itead-Sonoff-Thermostat) | Hard |
