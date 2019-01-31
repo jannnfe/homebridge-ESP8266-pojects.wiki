@@ -1,5 +1,5 @@
 # Introduction
-This post is about a very great project: [Luani HV/IO Board](https://luani.de/projekte/esp8266-hvio/)! Especially in the European area, this project could be very interesting, because it is a two-channel relay, which also provides the I2C interface to install exterene sensors on it and it is powered by high voltage. So be careful when working with main voltage!
+This post is about a very great project: [Luani HV I/O Board](https://luani.de/projekte/esp8266-hvio/)! Especially in the European area, this project could be very interesting, because it is a two-channel relay, which also provides the I2C interface to install exterene sensors on it and it is powered by high voltage. So be careful when working with main voltage!
 
 # Pictures & Sample
 ![links](https://user-images.githubusercontent.com/30130742/52011774-32c84680-24d9-11e9-94f4-bbc4fbd9d859.png)
@@ -90,6 +90,16 @@ endon
 ![hardware](https://user-images.githubusercontent.com/30130742/52014056-d9631600-24de-11e9-8ba8-573887fa3027.png)
 
 That was all. Under Controller you can create a new MQTT controller and simply control the relays via MQTT, for example, with your home automation software. All you have to do is assign an index to the outputs in the switch inputs, for example if you use Domoticz.
+
+# Modified Casing
+The suitable housing for the module is also available for download from the project creator on the [https://luani.de/projekte/esp8266-hvio/unterputz-leergehaeuse/](website). I've made two improvements to the case that make it even better. For one, the power adapter did not quite fit into the case. I have adapted this small recess. Likewise, it was not possible to reach the I/O pins with housing. That's why I exposed them with one hole each.
+
+![overview](https://user-images.githubusercontent.com/30130742/52072881-5b5a4a00-2586-11e9-8f18-4105bbd09920.png)
+![side](https://user-images.githubusercontent.com/30130742/52072878-5b5a4a00-2586-11e9-8e56-9485eb491a23.png)
+![top](https://user-images.githubusercontent.com/30130742/52072879-5b5a4a00-2586-11e9-826a-c4d4975ffed0.png)
+![front](https://user-images.githubusercontent.com/30130742/52072880-5b5a4a00-2586-11e9-86c0-2d3bab7bec20.png)
+
+Download: LuaniESP8266-Deckel-IO
 
 # Remarks
 If you have questions about this project, you can ask them [here](https://github.com/jannnfe/homebridge-ESP8266-pojects/issues)!
