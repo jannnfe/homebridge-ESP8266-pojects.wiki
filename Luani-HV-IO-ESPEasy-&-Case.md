@@ -92,7 +92,7 @@ endon
 That was all. Under Controller you can create a new MQTT controller and simply control the relays via MQTT, for example, with your home automation software. All you have to do is assign an index to the outputs in the switch inputs, for example if you use Domoticz.
 
 # Modified Casing
-The suitable housing for the module is also available for download from the project creator on the [https://luani.de/projekte/esp8266-hvio/unterputz-leergehaeuse/](website). I've made two improvements to the case that make it even better. For one, the power adapter did not quite fit into the case. I have adapted this small recess. Likewise, it was not possible to reach the I/O pins with housing. That's why I exposed them with one hole each.
+The suitable housing for the module is also available for download from the project creator on the [website](https://luani.de/projekte/esp8266-hvio/unterputz-leergehaeuse/). I've made two improvements to the case that make it even better. For one, the power adapter did not quite fit into the case. I have adapted this small recess. Likewise, it was not possible to reach the I/O pins with housing. That's why I exposed them with one hole each.
 
 ![overview](https://user-images.githubusercontent.com/30130742/52072881-5b5a4a00-2586-11e9-8f18-4105bbd09920.png)
 ![side](https://user-images.githubusercontent.com/30130742/52072878-5b5a4a00-2586-11e9-8e56-9485eb491a23.png)
